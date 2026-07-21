@@ -63,10 +63,10 @@ export default function OrganiserSignUp() {
               transition={{ duration: 0.25 }}
             >
               {step === 0 && <OrgStepBasicInfo data={data} update={update} onNext={next} />}
-              {step === 1 && <OrgStepNIN data={data} update={update} onNext={next} onBack={back} />}
-              {step === 2 && <OrgStepIDUpload data={data} update={update} onNext={next} onBack={back} />}
-              {step === 3 && <OrgStepBiometrics data={data} update={update} onNext={next} onBack={back} />}
-              {step === 4 && <OrgStepVerifying data={data} />}
+              {step === 1 && <OrgStepNIN data={data as any} update={update as any} onNext={next} onBack={back} />}
+              {step === 2 && <OrgStepIDUpload data={data as any} update={update} onNext={next} onBack={back} />}
+              {step === 3 && <OrgStepBiometrics data={data as any} update={update} onNext={next} onBack={back} />}
+              {step === 4 && <OrgStepVerifying data={data as any} />}
             </motion.div>
           </AnimatePresence>
         </div>
