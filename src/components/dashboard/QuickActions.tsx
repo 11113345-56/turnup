@@ -31,14 +31,16 @@ const ACTIONS = [
     title: 'Raise Support Ticket',
     subtitle: 'Get help from admin',
     bg: 'bg-slate-50',
-    fg: 'text-slate-500'
+    fg: 'text-slate-500',
+    to: '/dashboard/support'
   },
   {
     icon: UserCog,
     title: 'My Profile',
     subtitle: 'Update your details',
     bg: 'bg-emerald-50',
-    fg: 'text-emerald-600'
+    fg: 'text-emerald-600',
+    to: '/dashboard/profile'
   }
 ]
 

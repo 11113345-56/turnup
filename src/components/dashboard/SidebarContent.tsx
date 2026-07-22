@@ -40,9 +40,9 @@ const NAV_BY_ROLE: Record<Role, NavItem[]> = {
     { icon: CalendarPlus, label: 'Create Event', to: '/dashboard/organiser/create-event' },
     { icon: Ticket, label: 'My Events', to: '/dashboard/organiser/events' },
     { icon: BarChart3, label: 'Ticket Analytics', to: '/dashboard/organiser/analytics' },
-    { icon: Handshake, label: 'Service Providers' },
-    { icon: MessageSquare, label: 'Messages', badge: 2 },
-    { icon: Bell, label: 'Notifications' }
+    { icon: Handshake, label: 'Service Providers', to: '/dashboard/organiser/providers' },
+    { icon: MessageSquare, label: 'Messages', badge: 2, to: '/dashboard/organiser/messages' },
+    { icon: Bell, label: 'Notifications', to: '/dashboard/organiser/notifications' }
   ],
   provider: [
     { icon: LayoutDashboard, label: 'Dashboard', to: '/dashboard/provider' },
@@ -54,11 +54,23 @@ const NAV_BY_ROLE: Record<Role, NavItem[]> = {
   ]
 }
 
-const ACCOUNT_ITEMS = [
-  { icon: UserCog, label: 'My Profile' },
-  { icon: HelpCircle, label: 'Support' },
-  { icon: BookOpen, label: 'Guide' }
-]
+const ACCOUNT_BY_ROLE: Record<Role, NavItem[]> = {
+  attendee: [
+    { icon: UserCog, label: 'My Profile', to: '/dashboard/profile' },
+    { icon: HelpCircle, label: 'Support', to: '/dashboard/support' },
+    { icon: BookOpen, label: 'Guide', to: '/dashboard/guide' }
+  ],
+  organiser: [
+    { icon: UserCog, label: 'My Profile', to: '/dashboard/organiser/profile' },
+    { icon: HelpCircle, label: 'Support', to: '/dashboard/organiser/support' },
+    { icon: BookOpen, label: 'Guide', to: '/dashboard/organiser/guide' }
+  ],
+  provider: [
+    { icon: UserCog, label: 'My Profile' },
+    { icon: HelpCircle, label: 'Support' },
+    { icon: BookOpen, label: 'Guide' }
+  ]
+}
 
 interface Props {
   userName: string
@@ -133,11 +145,14 @@ export default function SidebarContent({ userName, userId, role, onNavigate }: P
         <p className="px-3 text-[11px] font-semibold tracking-wide text-white/30 mb-1 mt-5">
           ACCOUNT
         </p>
-        {ACCOUNT_ITEMS.map((item) => (
+        {ACCOUNT_BY_ROLE[role].map((item) => (
           <button
             key={item.label}
-            disabled
-            className="w-full flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium text-white/30 cursor-default"
+            onClick={() => go(item.to)}
+            disabled={!item.to}
+            className={`w-full flex items-center gap-3 px-3 py-3 rounded-xl text-sm font-medium transition-colors ${
+              item.to ? 'text-white/60 hover:bg-white/5 hover:text-white' : 'text-white/30 cursor-default'
+            }`}
           >
             <item.icon size={18} />
             {item.label}

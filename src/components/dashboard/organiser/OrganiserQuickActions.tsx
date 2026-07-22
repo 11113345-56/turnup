@@ -23,21 +23,24 @@ const ACTIONS = [
     title: 'Service Providers',
     subtitle: 'Book catering, decor & more',
     bg: 'bg-amber-50',
-    fg: 'text-amber-600'
+    fg: 'text-amber-600',
+    to: '/dashboard/organiser/providers'
   },
   {
     icon: HelpCircle,
     title: 'Raise Support Ticket',
     subtitle: 'Get help from admin',
     bg: 'bg-slate-50',
-    fg: 'text-slate-500'
+    fg: 'text-slate-500',
+    to: '/dashboard/organiser/support'
   },
   {
     icon: UserCog,
     title: 'My Profile',
     subtitle: 'Update your details',
     bg: 'bg-emerald-50',
-    fg: 'text-emerald-600'
+    fg: 'text-emerald-600',
+    to: '/dashboard/organiser/profile'
   }
 ]
 
@@ -54,11 +57,8 @@ export default function OrganiserQuickActions() {
         {ACTIONS.map((a) => (
           <button
             key={a.title}
-            onClick={() => a.to && navigate(a.to)}
-            disabled={!a.to}
-            className={`flex items-center gap-3 px-4 py-3.5 rounded-2xl text-left transition-all ${a.bg} ${
-              a.to ? 'hover:brightness-95' : 'opacity-50 cursor-default'
-            }`}
+            onClick={() => navigate(a.to)}
+            className={`flex items-center gap-3 px-4 py-3.5 rounded-2xl text-left transition-all hover:brightness-95 ${a.bg}`}
           >
             <a.icon size={18} className={a.fg} />
             <div>
