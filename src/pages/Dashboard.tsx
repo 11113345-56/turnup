@@ -5,7 +5,7 @@ import ActivityStats from '../components/dashboard/ActivityStats'
 import QuickActions from '../components/dashboard/QuickActions'
 import UpcomingEvents from '../components/dashboard/UpcomingEvents'
 
-const USER_NAME = 'Jane Mukasa'
+const USER_NAME = 'Tricia Namugenyi'
 
 export default function Dashboard() {
   return (

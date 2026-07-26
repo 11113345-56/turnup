@@ -11,10 +11,10 @@ const SLIDES = [
     scene: CrowdScene,
     icon: Sparkles,
     iconBg: 'from-violet-500 to-fuchsia-500',
-    titleA: 'Campus Events,',
+    titleA: 'The Vibe,',
     titleB: 'Unleashed',
     titleBColor: 'text-violet-400',
-    body: 'Discover the hottest shows, block parties, and cultural nights happening on and around your campus — all in one place.'
+    body: 'Discover the hottest shows, block parties, and cultural nights happening on and around your campus  all in one place.'
   },
   {
     scene: StageScene,
@@ -32,7 +32,7 @@ const SLIDES = [
     titleA: 'Verified.',
     titleB: 'Secure. Yours.',
     titleBColor: 'text-rose-400',
-    body: 'Your ticket is an encrypted QR code. Your ID is biometrically verified. Campus-grade trust with nightlife-level energy.'
+    body: 'Your ticket is an encrypted QR code. Your ID is biometrically verified. Campus grade trust with nightlife level energy.'
   }
 ]
 

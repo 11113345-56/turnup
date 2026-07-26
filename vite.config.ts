@@ -11,7 +11,7 @@ export default defineConfig({
       manifest: {
         name: 'TurnUp',
         short_name: 'TurnUp',
-        description: 'Your campus. Your scene.',
+        description: 'feel it before you are there.',
         theme_color: '#0a0e1a',
         background_color: '#0a0e1a',
         display: 'standalone',
