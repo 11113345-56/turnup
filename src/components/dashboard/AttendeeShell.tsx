@@ -4,7 +4,7 @@ import StaticSidebar from './StaticSidebar'
 import TopBar from './TopBar'
 
 // Placeholder session user — wire up to real auth state later.
-const USER = { name: 'Jane Mukasa', id: 'TURNUP-2026-0417' }
+const USER = { name: 'Tricia Namugenyi', id: 'TURNUP-2026-0417' }
 
 export default function AttendeeShell({ title, children }: { title: string; children: ReactNode }) {
   const [drawerOpen, setDrawerOpen] = useState(false)
