@@ -19,7 +19,7 @@ export default function VerifyBadgeCard() {
         <div className="flex gap-3 mt-5">
           <button className="flex-1 flex items-center justify-center gap-2 bg-amber-400 hover:bg-amber-300 text-slate-900 rounded-xl py-2.5 text-sm font-semibold transition-colors">
             <ShieldCheck size={16} />
-            Get Verified — UGX 15,000
+            Get Verified — UGX XXXXX
           </button>
         </div>
       </div>
